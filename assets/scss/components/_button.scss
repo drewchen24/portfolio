@@ -27,30 +27,47 @@
   color: $gray-500;
 }
 
-.arrow-left {
-  width: 20px;
-  height: 13px;
-  transform: scaleX(-1);
-  align-self: center;
+// back-arrow
+.back-arrow {
+  .arrow-left {
+    width: 50px;
+    height: 13px;
+    align-self: center;
+    margin-top: 4px;
+
+    transform: scaleX(-1);
+
+    &:hover {
+      .arrow-line {
+        stroke-dashoffset: 0;
+        color: $orange-500;
+      }
+    }
+  }
+
+  .arrow-line {
+    stroke-dasharray: 68;
+    stroke-dashoffset: 16;
+
+    transition: stroke-dashoffset 0.4s ease;
+  }
+  .arrow-head {
+    opacity: 0;
+  }
+  &:hover {
+    .arrow-line {
+      stroke-dashoffset: 0;
+      color: $orange-500;
+    }
+    .arrow-head {
+      color: $orange-500;
+
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
 }
 
-.arrow-left-line {
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 0.6;
-  stroke-dasharray: 120;
-  stroke-dashoffset: 16;
-
-  transition: stroke-dashoffset 0.6s ease;
-}
-
-.arrow-left-head {
-  fill: currentColor;
-  transform: translateX(-1px);
-  transition:
-    opacity 0.35s ease 0.15s,
-    transform 0.35s ease 0.35s;
-}
 // back
 .back-btn {
   font-size: 16px;
@@ -59,20 +76,6 @@
 
   &:hover {
     color: $gray-400;
-  }
-}
-
-.back-btn {
-  &:hover {
-    .arrow-left-line {
-      stroke-dashoffset: -20;
-      color: $gray-500;
-    }
-    .arrow-left-head {
-      opacity: 1;
-      transform: translateX(0);
-      color: $gray-500;
-    }
   }
 }
 
