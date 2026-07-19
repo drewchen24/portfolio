@@ -33,6 +33,7 @@ npm run dev
 
 ## 資料夾結構
 
+```text
 portfolio /
 ├── assets
 | ├── images // 圖片放置處
@@ -53,3 +54,4 @@ portfolio /
 ### 注意事項
 
 - 已將 pages 資料夾內的 index.html 預設為首頁，建議不要任意修改 index.html 的檔案名稱
+```
