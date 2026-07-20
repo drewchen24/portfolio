@@ -48,7 +48,7 @@ portfolio /
 ├── package-lock.json
 ├── package.json
 ├── pages // 頁面放置處
-| ├── portfolio // 作品集頁面放置處
+| └── portfolio // 作品集頁面放置處
 └── vite.config.js
 
 ### 注意事項
