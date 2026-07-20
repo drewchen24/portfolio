@@ -50,8 +50,8 @@ portfolio /
 ├── pages // 頁面放置處
 | └── portfolio // 作品集頁面放置處
 └── vite.config.js
+```
 
 ### 注意事項
 
 - 已將 pages 資料夾內的 index.html 預設為首頁，建議不要任意修改 index.html 的檔案名稱
-```
