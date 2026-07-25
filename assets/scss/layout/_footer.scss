@@ -1,9 +1,30 @@
+@use "sass:map";
+
+.footer {
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+  background-color: white;
+
+  font-size: $font-size-sm;
+  @include media-breakpoint-up(lg) {
+    font-size: $font-size-base;
+    background: none;
+  }
+}
+
 .custom-btn-backtotop {
   border: 0;
   background: none;
   color: $gray-800;
   cursor: pointer;
+  padding: map.get($spacers, 4);
+
   &:hover {
     color: $gray-600;
+  }
+
+  @include media-breakpoint-up(lg) {
+    padding: 0;
   }
 }
