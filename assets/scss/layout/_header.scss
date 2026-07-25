@@ -25,18 +25,16 @@
     transform: translateX(-50%);
     transition: width 0.3s ease;
   }
-
   &:hover,
   &.active {
     color: $orange-400;
   }
-
-  &:hover::after,
-  &.active::after {
-    width: 80%;
-  }
-
   @include media-breakpoint-up(lg) {
+    &:hover::after,
+    &.active::after {
+      width: 80%;
+    }
+
     &::after {
       content: "";
       bottom: 0px;
