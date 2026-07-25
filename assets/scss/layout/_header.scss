@@ -1,3 +1,13 @@
+@use "sass:map";
+
+.z-index-1035 {
+  z-index: 1035 !important;
+}
+
+.z-index-1034 {
+  z-index: 1034 !important; // 比 bs 預設的 fixed 多 （為了遮蓋 back to top 按鈕）
+}
+
 .nav-link-line {
   position: relative;
   color: $gray-600;
@@ -6,7 +16,7 @@
     content: "";
     position: absolute;
     left: 50%;
-    bottom: 6px;
+    bottom: -4px;
 
     width: 0;
     height: 1.5px;
@@ -25,17 +35,77 @@
   &.active::after {
     width: 80%;
   }
+
+  @include media-breakpoint-up(lg) {
+    &::after {
+      content: "";
+      bottom: 0px;
+    }
+  }
 }
 
 .navbar {
   transition:
     background-color 0.3s ease,
     box-shadow 0.3s ease;
-  background-color: transparent;
+  background-color: white;
+
+  @include media-breakpoint-up(lg) {
+    background: none;
+  }
 }
 
 .navbar.scrolled {
-  background: linear-gradient(rgba(255, 255, 255, 0.298) 40%);
-  backdrop-filter: blur(28px);
-  -webkit-backdrop-filter: blur(12px);
+  background-color: white;
+
+  @include media-breakpoint-up(lg) {
+    background: linear-gradient(rgba(255, 255, 255, 0.298) 40%);
+    backdrop-filter: blur(28px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+}
+
+.custom-nav-link {
+  color: $gray-700;
+  font-size: $font-size-base;
+  display: block;
+  padding-top: 0.343rem;
+  padding-bottom: 0.343rem;
+
+  @include media-breakpoint-up(lg) {
+    font-size: $font-size-base;
+    padding-top: map.get($spacers, 1);
+    padding-bottom: map.get($spacers, 1);
+    padding-left: map.get($spacers, 3);
+    padding-right: map.get($spacers, 3);
+  }
+}
+
+.custom-nav-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba($black, 0.4);
+}
+
+.custom-nav-toggle-btn {
+  transition: none;
+  border-width: 0;
+  padding: map.get($spacers, 2);
+  color: $gray-600;
+
+  background-color: transparent;
+  &:hover,
+  &:active {
+    color: $gray-800;
+  }
+}
+
+.custom-navbar-collapse-mobile {
+  top: 4.5rem;
+  left: 0;
+  min-width: 100%;
+  background-color: white;
 }

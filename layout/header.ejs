@@ -1,24 +1,72 @@
-<nav class="navbar navbar-expand-lg py-5 fixed-top" id="navbar">
-  <div class="container-xxl">
-    <a class="navbar-brand display-title" href="#">Drew Chen</a>
-    <div class="collapse navbar-collapse" id="navbarNav">
+<nav class="navbar navbar-expand-lg py-5 sticky-top z-index-1035" id="navbar">
+  <div class="container">
+    <a class="navbar-brand display-title" href="index.html">Drew Chen</a>
+
+    <!-- 網頁版導覽連結 -->
+    <div class="d-none d-lg-block">
       <ul class="navbar-nav gap-11 ms-auto me-10">
         <li class="nav-item">
-          <a class="nav-link nav-link-line" aria-current="page" href="#"
-            >WORK</a
+          <a class="nav-link nav-link-line" href="about.html">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link nav-link-line" href="works.html">WORKs</a>
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link nav-link-line"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=drewchen24@gmail.com"
+            target="_blank"
+            >CONTACT</a
           >
         </li>
-        <li class="nav-item">
-          <a class="nav-link nav-link-line" href="#">ABOUT</a>
+      </ul>
+    </div>
+
+    <!-- 手機版漢堡選單按鈕 -->
+    <button
+      id="custom-nav-toggle-btn"
+      class="btn custom-nav-toggle-btn d-block d-lg-none collapsed"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="material-symbols-sharp d-block d-lg-none"> menu </span>
+    </button>
+    <!-- 手機版導覽列連結 -->
+    <div
+      class="collapse d-lg-none position-absolute text-center custom-navbar-collapse-mobile"
+      id="navbarNav"
+    >
+      <ul class="navbar-nav p-6 gap-3">
+        <li class="nav-item py-4">
+          <a class="nav-link-line" href="about.html">ABOUT</a>
         </li>
-        <li class="nav-item">
-          <a class="nav-link nav-link-line" href="#">RESUME</a>
+        <li class="nav-item py-4">
+          <a class="nav-link-line" href="works.html">WORKs</a>
+        </li>
+        <li class="nav-item py-4">
+          <a
+            class="nav-link-line"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=drewchen24@gmail.com"
+            target="_blank"
+            >CONTACT</a
+          >
         </li>
       </ul>
     </div>
   </div>
 </nav>
 
+<!-- 手機版導覽列遮罩 -->
+<div
+  id="custom-nav-overlay"
+  class="custom-nav-overlay z-index-1034 d-none d-lg-none"
+></div>
+
+<!-- 下滑時navbar出現透明背景 -->
 <script>
   const navbar = document.getElementById("navbar");
 
@@ -28,5 +76,26 @@
     } else {
       navbar.classList.remove("scrolled");
     }
+  });
+</script>
+
+<!-- JS: 手機版導覽列遮罩 -->
+<script type="module">
+  const navbarNav = document.getElementById("navbarNav");
+  const navOverlay = document.getElementById("custom-nav-overlay");
+  const navToggleBtn = document.getElementById("custom-nav-toggle-btn");
+
+  navbarNav.addEventListener("show.bs.collapse", () => {
+    navOverlay.classList.add("d-block");
+    navOverlay.classList.remove("d-none");
+  });
+
+  navbarNav.addEventListener("hidden.bs.collapse", () => {
+    navOverlay.classList.add("d-none");
+    navOverlay.classList.remove("d-block");
+  });
+
+  navOverlay.addEventListener("click", () => {
+    navToggleBtn.click();
   });
 </script>
