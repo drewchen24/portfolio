@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Lead</title>
+    <script type="module" crossorigin src="/web-layout-training-vite/assets/portfolio/bookLead-DR92OSWr.js"></script>
+    <link rel="modulepreload" crossorigin href="/web-layout-training-vite/assets/main-BCkA57Tr.js">
+    <link rel="stylesheet" crossorigin href="/web-layout-training-vite/assets/main-oVkUnen7.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg py-5 sticky-top z-index-1035" id="navbar">
+  <div class="container">
+    <a class="navbar-brand display-title" href="index.html">Drew Chen</a>
+
+    <!-- 網頁版導覽連結 -->
+    <div class="d-none d-lg-block">
+      <ul class="navbar-nav gap-11 ms-auto me-10">
+        <li class="nav-item">
+          <a class="nav-link nav-link-line" href="about.html">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link nav-link-line" href="works.html">WORKs</a>
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link nav-link-line"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=drewchen24@gmail.com"
+            target="_blank"
+            >CONTACT</a
+          >
+        </li>
+      </ul>
+    </div>
+
+    <!-- 手機版漢堡選單按鈕 -->
+    <button
+      id="custom-nav-toggle-btn"
+      class="btn custom-nav-toggle-btn d-block d-lg-none collapsed"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="material-symbols-sharp d-block d-lg-none"> menu </span>
+    </button>
+    <!-- 手機版導覽列連結 -->
+    <div
+      class="collapse d-lg-none position-absolute text-center custom-navbar-collapse-mobile"
+      id="navbarNav"
+    >
+      <ul class="navbar-nav p-6 gap-3">
+        <li class="nav-item py-4">
+          <a class="nav-link-line" href="about.html">ABOUT</a>
+        </li>
+        <li class="nav-item py-4">
+          <a class="nav-link-line" href="works.html">WORKs</a>
+        </li>
+        <li class="nav-item py-4">
+          <a
+            class="nav-link-line"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=drewchen24@gmail.com"
+            target="_blank"
+            >CONTACT</a
+          >
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 手機版導覽列遮罩 -->
+<div
+  id="custom-nav-overlay"
+  class="custom-nav-overlay z-index-1034 d-none d-lg-none"
+></div>
+
+<!-- 下滑時navbar出現透明背景 -->
+<script>
+  const navbar = document.getElementById("navbar");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 10) {
+      navbar.classList.add("scrolled");
+    } else {
+      navbar.classList.remove("scrolled");
+    }
+  });
+</script>
+
+<!-- JS: 手機版導覽列遮罩 -->
+
+    <main class="py-13">
+      <div class="container">
+        <div class="row">
+          <!-- Title -->
+          <div class="col-lg-3">
+            <div class="sidebar">
+              <!-- Title -->
+              <div>
+                <h3 class="tc-font fw-light display-6 mb-3">書之領路人</h3>
+                <p class="fs-5 fw-light mb-6">Book Lead</p>
+
+                <!-- <button target="plantique" class="btn">
+                  <a
+                    href="https://kira134679.github.io/plantique-life/"
+                    target="_blank"
+                    class="custom-btn"
+                  >
+                    Website
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 22 22"
+                      fill="currentColor"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M18.1424 9.14201L18.8495 9.84911L3.90779 24.7908L3.20068 24.0837L18.1424 9.14201Z"
+                        fill="currentColor"
+                      />
+                      <path
+                        d="M20.4581 17.5727L18.5549 9.84625L10.7771 7.99439L20.7058 7.55273L20.4581 17.5727Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </a>
+                </button> -->
+              </div>
+              <a class="back-arrow border-0" href="../work.html">
+                <div class="d-flex">
+                  <svg
+                    class="arrow-left"
+                    viewBox="0 0 40 13"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path class="arrow-line" d="M0 6.5H30" />
+                    <path
+                      class="arrow-head"
+                      d="M26.0693 13L30 6.5L26 0L33 6.40376L26.0693 13Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                  <p
+                    class="arrow-text text-nowrap align-self-center display-title fw-bolder fs-5 m-0 me-4"
+                  >
+                    Back to all works
+                  </p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Info -->
+          <div class="col-lg-9">
+            <div class="mb-0 justify-content-center align-self-center">
+              <img
+                src="/web-layout-training-vite/assets/bookLead-01-DmZYzk7U.png"
+                alt="bookLead"
+                class="img-fluid"
+              />
+              <img
+                src="/web-layout-training-vite/assets/bookLead-02-DVpyrTUw.png"
+                alt="bookLead"
+                class="img-fluid"
+              />
+              <img
+                src="/web-layout-training-vite/assets/bookLead-03-BciCY5-o.png"
+                alt="bookLead"
+                class="img-fluid bg-white"
+              />
+              <img
+                src="/web-layout-training-vite/assets/bookLead-04-DsCElcwe.png"
+                alt="bookLead"
+                class="img-fluid"
+              />
+              <img
+                src="/assets/images/portfolio/05_bookLead/bookLead-05.png"
+                alt="bookLead"
+                class="img-fluid"
+              />
+              <img
+                src="/web-layout-training-vite/assets/bookLead-06-D3ySdLSM.png"
+                alt="bookLead"
+                class="img-fluid"
+              />
+              <img
+                src="/web-layout-training-vite/assets/bookLead-07-B1jwhlt0.png"
+                alt="bookLead"
+                class="img-fluid"
+              />
+              <img
+                src="/web-layout-training-vite/assets/bookLead-08-CJCKAwz_.png"
+                alt="bookLead"
+                class="img-fluid"
+              />
+              <img
+                src="/web-layout-training-vite/assets/bookLead-09-DzqvKMSo.jpg"
+                alt="bookLead"
+                class="img-fluid bg-white"
+              />
+              <img
+                src="/web-layout-training-vite/assets/bookLead-10-cN7ohuj9.jpg"
+                alt="bookLead"
+                class="img-fluid bg-white"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+  <div class="container">
+    <div
+      class="d-flex justify-content-between align-items-start align-items-lg-center"
+    >
+      <!-- 手機版 -->
+      <div class="d-lg-none d-flex flex-column align-content-start w-100">
+        <ul class="navbar-nav gap-6 fs-5 mb-6">
+          <li
+            class="nav-item d-flex justify-content-between align-items-center w-100"
+          >
+            <a class="nav-link nav-link-line" aria-current="page" href="#">
+              <svg
+                class="mb-2"
+                width="32px"
+                height="28"
+                viewBox="0 0 32 28"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M25.79,9.38c0-1.24-.96-2.24-2.13-2.24h-14.99c-1.18,0-2.14,1-2.14,2.24v9.67c0,1.27.96,2.27,2.18,2.27h14.91c1.22,0,2.18-.99,2.18-2.25v-9.69ZM24.5,9.39v9.3l-4.47-5.33,4.46-4.13s.01.1.01.16ZM16.18,15.13l-7.18-6.65h14.35l-7.17,6.65ZM13.29,14.25l2.43,2.25c.26.25.65.24.91,0l2.44-2.27,4.77,5.72c-.05.01-.11.02-.17.02h-14.99c-.06,0-.11,0-.15-.01l4.76-5.7ZM12.32,13.37l-4.48,5.36v-9.33c0-.06,0-.11.01-.17l4.46,4.14Z"
+                />
+              </svg>
+              Email</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link nav-link-line ps-2"
+              href="https://www.linkedin.com/in/drew-chen-link24"
+              target="_blank"
+              >LINKEDIN</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link nav-link-line ps-2"
+              href="https://www.behance.net/drewchen24"
+              target="_blank"
+              >BEHANCE</a
+            >
+          </li>
+        </ul>
+
+        <p class="fs-sm en-font m-0">@ 2026 by Drew Chen</p>
+      </div>
+
+      <!-- 網頁版 -->
+      <p class="d-none d-lg-block fs-6 en-font m-0">@ 2026 by Drew Chen</p>
+      <div
+        class="d-lg-flex d-none justify-content-between align-items-bottom py-4 ms-auto"
+      >
+        <ul
+          class="d-flex list-unstyled ms-auto align-items-center gap-11 fs-5 me-8"
+        >
+          <li class="nav-item fs-6">
+            <a
+              class="nav-link nav-link-line"
+              aria-current="page"
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=drewchen24@gmail.com"
+              target="_blank"
+            >
+              <svg
+                class="pb-2"
+                width="32px"
+                height="24px"
+                viewBox="0 0 32 24"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M25.79,9.38c0-1.24-.96-2.24-2.13-2.24h-14.99c-1.18,0-2.14,1-2.14,2.24v9.67c0,1.27.96,2.27,2.18,2.27h14.91c1.22,0,2.18-.99,2.18-2.25v-9.69ZM24.5,9.39v9.3l-4.47-5.33,4.46-4.13s.01.1.01.16ZM16.18,15.13l-7.18-6.65h14.35l-7.17,6.65ZM13.29,14.25l2.43,2.25c.26.25.65.24.91,0l2.44-2.27,4.77,5.72c-.05.01-.11.02-.17.02h-14.99c-.06,0-.11,0-.15-.01l4.76-5.7ZM12.32,13.37l-4.48,5.36v-9.33c0-.06,0-.11.01-.17l4.46,4.14Z"
+                />
+              </svg>
+              Email</a
+            >
+          </li>
+          <li class="nav-item fs-6">
+            <a
+              class="nav-link nav-link-line"
+              href="https://www.linkedin.com/in/drew-chen-link24"
+              target="_blank"
+              >LINKEDIN</a
+            >
+          </li>
+          <li class="nav-item fs-6">
+            <a
+              class="nav-link nav-link-line"
+              href="https://www.behance.net/drewchen24"
+              target="_blank"
+              >BEHANCE</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <!-- Back to Top Button -->
+      <button
+        id="custom-btn-backtotop"
+        class="btn custom-btn-backtotop"
+        type="button"
+      >
+        <svg
+          width="32"
+          height="32"
+          viewBox="0 0 32 32"
+          fill="currentColor"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M7.2002 23.5921V23.5681L16.0002 8.39209L24.8002 23.6081L7.2002 23.5921Z"
+            fill="currentColor"
+          />
+        </svg>
+        TOP
+      </button>
+    </div>
+  </div>
+</footer>
+
+
+  </body>
+</html>

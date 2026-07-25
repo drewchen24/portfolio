@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drew's Portfolio</title>
+    <script type="module" crossorigin src="/web-layout-training-vite/assets/index-HnSQBSQC.js"></script>
+    <link rel="modulepreload" crossorigin href="/web-layout-training-vite/assets/main-BCkA57Tr.js">
+    <link rel="stylesheet" crossorigin href="/web-layout-training-vite/assets/main-oVkUnen7.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg py-5 sticky-top z-index-1035" id="navbar">
+  <div class="container">
+    <a class="navbar-brand display-title" href="index.html">Drew Chen</a>
+
+    <!-- 網頁版導覽連結 -->
+    <div class="d-none d-lg-block">
+      <ul class="navbar-nav gap-11 ms-auto me-10">
+        <li class="nav-item">
+          <a class="nav-link nav-link-line" href="about.html">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link nav-link-line" href="works.html">WORKs</a>
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link nav-link-line"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=drewchen24@gmail.com"
+            target="_blank"
+            >CONTACT</a
+          >
+        </li>
+      </ul>
+    </div>
+
+    <!-- 手機版漢堡選單按鈕 -->
+    <button
+      id="custom-nav-toggle-btn"
+      class="btn custom-nav-toggle-btn d-block d-lg-none collapsed"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="material-symbols-sharp d-block d-lg-none"> menu </span>
+    </button>
+    <!-- 手機版導覽列連結 -->
+    <div
+      class="collapse d-lg-none position-absolute text-center custom-navbar-collapse-mobile"
+      id="navbarNav"
+    >
+      <ul class="navbar-nav p-6 gap-3">
+        <li class="nav-item py-4">
+          <a class="nav-link-line" href="about.html">ABOUT</a>
+        </li>
+        <li class="nav-item py-4">
+          <a class="nav-link-line" href="works.html">WORKs</a>
+        </li>
+        <li class="nav-item py-4">
+          <a
+            class="nav-link-line"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=drewchen24@gmail.com"
+            target="_blank"
+            >CONTACT</a
+          >
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 手機版導覽列遮罩 -->
+<div
+  id="custom-nav-overlay"
+  class="custom-nav-overlay z-index-1034 d-none d-lg-none"
+></div>
+
+<!-- 下滑時navbar出現透明背景 -->
+<script>
+  const navbar = document.getElementById("navbar");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 10) {
+      navbar.classList.add("scrolled");
+    } else {
+      navbar.classList.remove("scrolled");
+    }
+  });
+</script>
+
+<!-- JS: 手機版導覽列遮罩 -->
+
+    <section class="py-13">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="d-flex flex-column justify-content-center h-100 px-4">
+              <h1 class="index-title mb-0">Hi !</h1>
+              <h3 class="display-3">
+                This is Drew / <span class="tc-font display-5">儀珊</span>
+              </h3>
+              <p class="en-font fs-3 text-secondary mb-8">
+                I am UI Designer and Graphic Designer,
+                <span class="en-font d-lg-block">
+                  and always enjoying the creative</span
+                >
+              </p>
+              <div
+                class="en-font d-flex justify-content-start align-items-center fs-4"
+              >
+                <svg
+                  class="me-2"
+                  width="32px"
+                  height="28"
+                  viewBox="0 0 32 28"
+                  fill="currentColor"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M25.79,9.38c0-1.24-.96-2.24-2.13-2.24h-14.99c-1.18,0-2.14,1-2.14,2.24v9.67c0,1.27.96,2.27,2.18,2.27h14.91c1.22,0,2.18-.99,2.18-2.25v-9.69ZM24.5,9.39v9.3l-4.47-5.33,4.46-4.13s.01.1.01.16ZM16.18,15.13l-7.18-6.65h14.35l-7.17,6.65ZM13.29,14.25l2.43,2.25c.26.25.65.24.91,0l2.44-2.27,4.77,5.72c-.05.01-.11.02-.17.02h-14.99c-.06,0-.11,0-.15-.01l4.76-5.7ZM12.32,13.37l-4.48,5.36v-9.33c0-.06,0-.11.01-.17l4.46,4.14Z"
+                  />
+                </svg>
+                drewchen24@gmail.com
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 d-flex justify-content-center">
+            <img
+              class="py-12"
+              src="/web-layout-training-vite/assets/Drew-01-CRYpOLqu.png"
+              alt="Drew-01"
+              style="width: 400px"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-8">
+      <div class="container">
+        <!-- scroll text -->
+        <div class="d-flex mb-12">
+          <p class="fs-5 fw-light m-0 me-3 text-secondary">
+            Scroll to see recently work
+          </p>
+          <svg
+            class="align-self-center"
+            width="18"
+            height="14"
+            viewBox="0 0 18 14"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g clip-path="url(#clip0_35_274)">
+              <path
+                d="M5 5.06931L11.5 9L18 5L11.5962 12L5 5.06931Z"
+                fill="currentColor"
+              />
+            </g>
+            <path d="M0.5 1H11.5V10" stroke="currentColor" />
+            <defs>
+              <clipPath id="clip0_35_274">
+                <rect
+                  width="13"
+                  height="7"
+                  fill="white"
+                  transform="translate(5 5)"
+                />
+              </clipPath>
+            </defs>
+          </svg>
+        </div>
+
+        <!-- content -->
+        <div class="row">
+          <!-- 貿協 -->
+          <div class="col-lg-6">
+            <a class="card border-0 mb-10" href="./portfolio/ticc.html">
+              <div class="card-img mb-10">
+                <img
+                  src="/web-layout-training-vite/assets/TICC-01_714x400px-cko5uKdT.png"
+                  alt="plantique-life"
+                  class=""
+                />
+              </div>
+              <div class="mb-3 d-block">
+                <div class="product-card">
+                  <h4 class="product-card-title mb-2">貿易協會 企業診斷網站</h4>
+                  <p class="mb-7">
+                    多肉植物電商網站，提供商品販賣及相關活動資訊，推廣多肉植物。
+                  </p>
+                </div>
+                <div class="d-flex justify-content-around">
+                  <div class="tag-group d-flex">
+                    <div class="tag me-3">Web Design</div>
+                    <div class="tag">2026</div>
+                  </div>
+                  <div class="ms-auto d-flex">
+                    <svg
+                      class="arrow me-3"
+                      viewBox="0 0 71 13"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path class="arrow-line" d="M0 6.5H68" />
+                      <path
+                        class="arrow-head"
+                        d="M64.0693 13L68 6.5L64 0L71 6.40376L64.0693 13Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                    <p
+                      class="card-text text-nowrap align-self-center display-title fw-bolder fs-5 m-0 me-4"
+                    >
+                      View Project
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+          <!-- 植感生活 -->
+          <div class="col-lg-6">
+            <a class="card border-0 mb-10" href="./portfolio/plantique.html">
+              <div class="card-img mb-10">
+                <img
+                  src="/web-layout-training-vite/assets/plantique-life-y7YcJcJh.png"
+                  alt="plantique-life"
+                />
+              </div>
+              <div class="mb-3 d-block">
+                <div class="product-card">
+                  <h4 class="product-card-title mb-2">植 感 生 活</h4>
+                  <p class="mb-7">
+                    多肉植物電商網站，提供商品販賣及相關活動資訊，推廣多肉植物。
+                  </p>
+                </div>
+                <div class="d-flex justify-content-around">
+                  <div class="tag-group d-flex">
+                    <div class="tag me-3">Front-end Engineering</div>
+                    <div class="tag">2025</div>
+                  </div>
+                  <div class="ms-auto d-flex">
+                    <svg
+                      class="arrow me-3"
+                      viewBox="0 0 71 13"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path class="arrow-line" d="M0 6.5H68" />
+                      <path
+                        class="arrow-head"
+                        d="M64.0693 13L68 6.5L64 0L71 6.40376L64.0693 13Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                    <p
+                      class="card-text text-nowrap align-self-center display-title fw-bolder fs-5 m-0 me-4"
+                    >
+                      View Project
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+          <!-- 京都散策 -->
+          <div class="col-lg-6">
+            <a class="card border-0 mb-13" href="./portfolio/kyotoapp.html">
+              <div class="card-img mb-10">
+                <img
+                  src="/web-layout-training-vite/assets/kyoto-01_714x400-r3_kenOI.png"
+                  alt="kyotoapp"
+                />
+              </div>
+              <div class="mb-3 d-block">
+                <div class="product-card">
+                  <h4 class="product-card-title mb-2">京 都 散 策</h4>
+                  <p class="mb-7">
+                    旅遊APP，客製化推薦行程，走訪京都特色，深度體驗當地文化。
+                  </p>
+                </div>
+                <div class="d-flex justify-content-around">
+                  <div class="tag-group d-flex">
+                    <div class="tag me-3">Product APP</div>
+                    <div class="tag">2024</div>
+                  </div>
+                  <div class="ms-auto d-flex">
+                    <svg
+                      class="arrow me-3"
+                      viewBox="0 0 71 13"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path class="arrow-line" d="M0 6.5H68" />
+                      <path
+                        class="arrow-head"
+                        d="M64.0693 13L68 6.5L64 0L71 6.40376L64.0693 13Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                    <p
+                      class="card-text text-nowrap align-self-center display-title fw-bolder fs-5 m-0 me-4"
+                    >
+                      View Project
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+          <!-- 書之領路人 -->
+          <div class="col-lg-6">
+            <a class="card border-0 mb-13" href="./portfolio/bookLead.html">
+              <div class="card-img mb-10">
+                <img
+                  src="/web-layout-training-vite/assets/bookLead-01_714x400-DKT2oJpz.png"
+                  alt="bookLead"
+                />
+              </div>
+              <div class="mb-3 d-block">
+                <div class="product-card">
+                  <h4 class="product-card-title mb-2">書之領路人</h4>
+                  <p class="mb-7">
+                    客製化推薦閱讀網站，精確建議選書，提升閱讀質量。
+                  </p>
+                </div>
+                <div class="d-flex justify-content-around">
+                  <div class="tag-group d-flex">
+                    <div class="tag me-3">Web Design</div>
+                    <div class="tag">2022</div>
+                  </div>
+                  <div class="ms-auto d-flex">
+                    <svg
+                      class="arrow me-3"
+                      viewBox="0 0 71 13"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path class="arrow-line" d="M0 6.5H68" />
+                      <path
+                        class="arrow-head"
+                        d="M64.0693 13L68 6.5L64 0L71 6.40376L64.0693 13Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                    <p
+                      class="card-text text-nowrap align-self-center display-title fw-bolder fs-5 m-0"
+                    >
+                      View Project
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-center">
+          <button class="custom-btn rounded-0 fs-6 py-1">
+            <a href="work.html" class="display-title">VIEW MORE</a>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+  <div class="container">
+    <div
+      class="d-flex justify-content-between align-items-start align-items-lg-center"
+    >
+      <!-- 手機版 -->
+      <div class="d-lg-none d-flex flex-column align-content-start w-100">
+        <ul class="navbar-nav gap-6 fs-5 mb-6">
+          <li
+            class="nav-item d-flex justify-content-between align-items-center w-100"
+          >
+            <a class="nav-link nav-link-line" aria-current="page" href="#">
+              <svg
+                class="mb-2"
+                width="32px"
+                height="28"
+                viewBox="0 0 32 28"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M25.79,9.38c0-1.24-.96-2.24-2.13-2.24h-14.99c-1.18,0-2.14,1-2.14,2.24v9.67c0,1.27.96,2.27,2.18,2.27h14.91c1.22,0,2.18-.99,2.18-2.25v-9.69ZM24.5,9.39v9.3l-4.47-5.33,4.46-4.13s.01.1.01.16ZM16.18,15.13l-7.18-6.65h14.35l-7.17,6.65ZM13.29,14.25l2.43,2.25c.26.25.65.24.91,0l2.44-2.27,4.77,5.72c-.05.01-.11.02-.17.02h-14.99c-.06,0-.11,0-.15-.01l4.76-5.7ZM12.32,13.37l-4.48,5.36v-9.33c0-.06,0-.11.01-.17l4.46,4.14Z"
+                />
+              </svg>
+              Email</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link nav-link-line ps-2"
+              href="https://www.linkedin.com/in/drew-chen-link24"
+              target="_blank"
+              >LINKEDIN</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link nav-link-line ps-2"
+              href="https://www.behance.net/drewchen24"
+              target="_blank"
+              >BEHANCE</a
+            >
+          </li>
+        </ul>
+
+        <p class="fs-sm en-font m-0">@ 2026 by Drew Chen</p>
+      </div>
+
+      <!-- 網頁版 -->
+      <p class="d-none d-lg-block fs-6 en-font m-0">@ 2026 by Drew Chen</p>
+      <div
+        class="d-lg-flex d-none justify-content-between align-items-bottom py-4 ms-auto"
+      >
+        <ul
+          class="d-flex list-unstyled ms-auto align-items-center gap-11 fs-5 me-8"
+        >
+          <li class="nav-item fs-6">
+            <a
+              class="nav-link nav-link-line"
+              aria-current="page"
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=drewchen24@gmail.com"
+              target="_blank"
+            >
+              <svg
+                class="pb-2"
+                width="32px"
+                height="24px"
+                viewBox="0 0 32 24"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M25.79,9.38c0-1.24-.96-2.24-2.13-2.24h-14.99c-1.18,0-2.14,1-2.14,2.24v9.67c0,1.27.96,2.27,2.18,2.27h14.91c1.22,0,2.18-.99,2.18-2.25v-9.69ZM24.5,9.39v9.3l-4.47-5.33,4.46-4.13s.01.1.01.16ZM16.18,15.13l-7.18-6.65h14.35l-7.17,6.65ZM13.29,14.25l2.43,2.25c.26.25.65.24.91,0l2.44-2.27,4.77,5.72c-.05.01-.11.02-.17.02h-14.99c-.06,0-.11,0-.15-.01l4.76-5.7ZM12.32,13.37l-4.48,5.36v-9.33c0-.06,0-.11.01-.17l4.46,4.14Z"
+                />
+              </svg>
+              Email</a
+            >
+          </li>
+          <li class="nav-item fs-6">
+            <a
+              class="nav-link nav-link-line"
+              href="https://www.linkedin.com/in/drew-chen-link24"
+              target="_blank"
+              >LINKEDIN</a
+            >
+          </li>
+          <li class="nav-item fs-6">
+            <a
+              class="nav-link nav-link-line"
+              href="https://www.behance.net/drewchen24"
+              target="_blank"
+              >BEHANCE</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <!-- Back to Top Button -->
+      <button
+        id="custom-btn-backtotop"
+        class="btn custom-btn-backtotop"
+        type="button"
+      >
+        <svg
+          width="32"
+          height="32"
+          viewBox="0 0 32 32"
+          fill="currentColor"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M7.2002 23.5921V23.5681L16.0002 8.39209L24.8002 23.6081L7.2002 23.5921Z"
+            fill="currentColor"
+          />
+        </svg>
+        TOP
+      </button>
+    </div>
+  </div>
+</footer>
+
+
+  </body>
+</html>
